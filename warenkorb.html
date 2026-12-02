@@ -109,19 +109,11 @@
               </p>
             </div>
           
+            
             <div class="consumer-info-item">
               <h3>Rücktrittsrecht</h3>
               <p>
-                Verbraucher haben ein gesetzliches Rücktrittsrecht
-                von 14 Tagen. Bei digitalen Inhalten, kann dieses Recht entfallen.
-              </p>
-              <p>
-                <p>
-                  <a href="ruecktritt">
-                    Vollständige Widerrufsbelehrung und
-                    gesetzliches Muster-Widerrufsformular
-                  </a>
-                </p>
+                Da alle Voraussetzung für § 18 Abs. 1 Z 11 FAGG gelten entfällt bei unserem Produkt das Rücktrittsrecht.
               </p>
             </div>
 
@@ -196,10 +188,27 @@
 
             <p>
               Bitte lesen Sie vor der Bestellung die
-              <a href="lizenz">Lizenzbedingungen</a>
-              und die Informationen zum gesetzlichen
-              Rücktrittsrecht.
+              <a href="lizenz">Lizenzbedingungen</a>.
             </p>
+
+            
+            <div class="checkout-email-field">
+              <label for="checkout-email">E-Mail-Adresse</label>
+              <input
+                type="email"
+                id="checkout-email"
+                name="email"
+                autocomplete="email"
+                placeholder="name@beispiel.at"
+                aria-describedby="checkout-email-error"
+                required
+              >
+              <p id="checkout-email-error"
+                 class="form-error"
+                 aria-live="polite"></p>
+            </div>
+
+
 
             <label class="consent-option">
               <input type="checkbox" id="download-consent">
@@ -218,6 +227,19 @@
                 mein Rücktrittsrecht verliere.
               </span>
             </label>
+
+
+            <p class="summary-small">
+              Nach der Bestellung erhalten Sie via E-Mail
+              eine Rechnung und eine Vertragsbestätigung
+              Die Software wird sofort zum Download zur Verfügung gestellt.
+            </p>
+
+            <p class="summary-small">
+              Hinweis: Alles wird ausschließlich simuliert.
+            </p>
+
+
             <p id="consent-error" class="form-error"
                role="alert"></p>
 
@@ -229,7 +251,7 @@
 
             <button id="checkout-btn"
                     class="button button-primary button-block"
-                    type="button" disabled>
+                    type="button">
               Zahlungspflichtig bestellen
             </button>
 
@@ -277,7 +299,7 @@
         <h2>Informationen</h2>
         <nav aria-label="Rechtliche Informationen">
           <a href="lizenz">Lizenz</a><a href="urheberrecht">Urheberrecht</a>
-<a href="ruecktritt">Widerruf</a>
+
           <a href="datenschutz">Datenschutz</a>
           <a href="barrierefreiheit">Barrierefreiheit</a>
           <a href="impressum">Impressum</a>
