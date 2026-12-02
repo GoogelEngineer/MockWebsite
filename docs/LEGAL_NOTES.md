@@ -2,7 +2,7 @@
 
 - ModernPlan: Markenrecherche EUIPO/TMview/ÖPA und Prüfung des verwendeten CSS-Logos noch offen.
 - Friedrich-Schmidt-Platz 1, 1010 Wien: reale Adresse des Wiener Rathauses; für die fiktive Demo nur ausdrücklich fiktiv zeigen, keine reale Geschäftsanschrift behaupten.
-- ruecktritt.html enthält amtlichen Mustertext aus FAGG Anhang I, Teil A/B; noch nicht final (Unternehmensdaten, Online-Widerrufsfunktion, konkreter Vertragsprozess).
+- ruecktritt enthält amtlichen Mustertext aus FAGG Anhang I, Teil A/B; noch nicht final (Unternehmensdaten, Online-Widerrufsfunktion, konkreter Vertragsprozess).
 - § 13a FAGG: Online-Widerrufsfunktion seit 01.10.2026 in einschlägigen echten Online-Verträgen; für vollständige Simulation noch technisch darzustellen.
 - § 18 Abs 1 Z 11 FAGG: Vorzeitiger Verlust des Rücktrittsrechts setzt mehr als Checkboxen voraus, insbesondere Vertragsbestätigung.
 - Anbieter-/Produktname in alten Texten konsistent prüfen.

@@ -163,7 +163,7 @@
           Ihre Auswahl wird lokal gespeichert und kann
           jederzeit geändert werden.
           Weitere Informationen finden Sie in der
-          <a href="datenschutz.html">Datenschutzerklärung</a>.
+          <a href="datenschutz">Datenschutzerklärung</a>.
         </p>
       </div>
 

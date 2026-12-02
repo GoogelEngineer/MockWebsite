@@ -58,7 +58,7 @@
         div.innerHTML = `
           <h2>Dein Warenkorb ist leer.</h2>
           <p>Du kannst das fiktive Softwareprodukt auf der Preisseite hinzufügen.</p>
-          <a class="button button-primary" href="preise.html">
+          <a class="button button-primary" href="preise">
             Zur Preisseite <span aria-hidden="true">↗</span>
           </a>
         `;
@@ -248,9 +248,9 @@ if (checkout) {
         caption.textContent =
           'ABB. ' +
           String(index + 1).padStart(2, '0') +
-          ' — ' +
+          ' - ' +
           captions[index] +
-          ' · Illustrative Softwareoberfläche, selbst gestaltet';
+          ' - selbst erstellte Softwareoberfläche';
       }
     };
 
