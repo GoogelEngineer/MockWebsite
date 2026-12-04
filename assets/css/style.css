@@ -186,7 +186,7 @@ button[data-preview-select] {
 
 @font-face {
   font-family: "Space Grotesk";
-  src: url(".indexfonts/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf")
+  src: url("../fonts/Space_Grotesk/SpaceGrotesk-VariableFont_wght.ttf")
        format("truetype");
   font-style: normal;
   font-weight: 300 700;
