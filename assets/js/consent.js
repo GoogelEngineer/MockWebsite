@@ -14,7 +14,7 @@
     .consent-banner {
       position: fixed;
       inset: auto 0 0;
-      z-index: 10000;
+      z-./: 10000;
       max-height: 85vh;
       overflow-y: auto;
       background: #fff;

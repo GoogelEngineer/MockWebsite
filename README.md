@@ -4,7 +4,7 @@ Dies ist eine **fiktive Studienwebsite** ohne echte Produkte, Bestellungen oder 
 
 ## Lokal öffnen
 
-`index` im Browser öffnen. Optional einen lokalen Webserver starten:
+`./` im Browser öffnen. Optional einen lokalen Webserver starten:
 
 ```bash
 python -m http.server 8000
