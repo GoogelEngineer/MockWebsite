@@ -43,16 +43,9 @@
     const items = document.getElementById('cart-items');
     const count = document.getElementById('summary-items');
     const total = document.getElementById('summary-total');
-    const btn = document.getElementById('checkout-btn');
 
     if (count) count.textContent = has ? '1' : '0';
     if (total) total.textContent = amount.format(has ? price : 0);
-    if (btn) {
-      const email = document.getElementById('checkout-email');
-      const consent1 = document.getElementById('download-consent');
-      const consent2 = document.getElementById('withdrawal-consent');
-
-    }
 
     if (items) {
       items.replaceChildren();
@@ -107,8 +100,8 @@ const checkout = document.getElementById('checkout-btn');
 if (checkout) {
   const email = document.getElementById('checkout-email');
   const emailError = document.getElementById('checkout-email-error');
+  const licenseConsent = document.getElementById('license-consent');
   const downloadConsent = document.getElementById('download-consent');
-  const withdrawalConsent = document.getElementById('withdrawal-consent');
   const error = document.getElementById('consent-error');
 
   const validateCheckout = () => {
@@ -119,36 +112,43 @@ if (checkout) {
     email.removeAttribute('aria-invalid');
 
     if (!email.value.trim()) {
-      emailError.textContent = 'Bitte geben Sie Ihre E-Mail-Adresse ein.';
+      emailError.textContent =
+        'Bitte geben Sie Ihre E-Mail-Adresse ein.';
       email.setAttribute('aria-invalid', 'true');
       valid = false;
     } else if (!email.validity.valid) {
-      emailError.textContent = 'Bitte geben Sie eine gültige E-Mail-Adresse ein.';
+      emailError.textContent =
+        'Bitte geben Sie eine gültige E-Mail-Adresse ein.';
       email.setAttribute('aria-invalid', 'true');
       valid = false;
     }
 
-    if (!downloadConsent.checked || !withdrawalConsent.checked) {
-      error.textContent = 'Bitte bestätigen Sie beide Erklärungen.';
+    if (!licenseConsent.checked || !downloadConsent.checked) {
+      error.textContent =
+        'Bitte stimmen Sie den Lizenzbedingungen zu und ' +
+        'bestätigen Sie die Erklärung zum Rücktrittsrecht.';
       valid = false;
     }
 
     if (!readCart()) {
-      error.textContent = 'Bitte fügen Sie zuerst ein Produkt zum Warenkorb hinzu.';
+      error.textContent =
+        'Bitte fügen Sie zuerst ein Produkt zum Warenkorb hinzu.';
       valid = false;
     }
 
     return valid;
   };
 
+  checkout.disabled = false;
+
   checkout.addEventListener('click', () => {
     if (!validateCheckout()) {
       if (email.getAttribute('aria-invalid') === 'true') {
         email.focus();
+      } else if (!licenseConsent.checked) {
+        licenseConsent.focus();
       } else if (!downloadConsent.checked) {
         downloadConsent.focus();
-      } else if (!withdrawalConsent.checked) {
-        withdrawalConsent.focus();
       }
       return;
     }
@@ -162,8 +162,8 @@ if (checkout) {
 
     writeCart(false);
     email.value = '';
+    licenseConsent.checked = false;
     downloadConsent.checked = false;
-    withdrawalConsent.checked = false;
 
     emailError.textContent = '';
     error.textContent = '';
