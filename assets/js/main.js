@@ -247,7 +247,7 @@ if (checkout) {
   ];
 
   if (previewPanels.length) {
-    let ./ = 0;
+    let index = 0;
 
     const selectors = [
       ...document.querySelectorAll('[data-preview-select]')
@@ -263,36 +263,36 @@ if (checkout) {
     ];
 
     const showPreview = next => {
-      ./ = (next + previewPanels.length) % previewPanels.length;
+      index = (next + previewPanels.length) % previewPanels.length;
 
       previewPanels.forEach((panel, i) => {
-        panel.hidden = i !== ./;
+        panel.hidden = i !== index;
       });
 
       selectors.forEach((button, i) => {
-        button.setAttribute('aria-pressed', String(i === ./));
+        button.setAttribute('aria-pressed', String(i === index));
       });
 
       if (counter) {
         counter.textContent =
-          String(./ + 1).padStart(2, '0') + ' / 03';
+          String(index + 1).padStart(2, '0') + ' / 03';
       }
 
       if (caption) {
         caption.textContent =
           'ABB. ' +
-          String(./ + 1).padStart(2, '0') +
+          String(index + 1).padStart(2, '0') +
           ' - ' +
-          captions[./] +
+          captions[index] +
           ' - selbst erstellte Softwareoberfläche';
       }
     };
 
     document.querySelector('[data-preview-prev]')
-      ?.addEventListener('click', () => showPreview(./ - 1));
+      ?.addEventListener('click', () => showPreview(index - 1));
 
     document.querySelector('[data-preview-next]')
-      ?.addEventListener('click', () => showPreview(./ + 1));
+      ?.addEventListener('click', () => showPreview(index + 1));
 
     selectors.forEach(button => {
       button.addEventListener('click', () => {
