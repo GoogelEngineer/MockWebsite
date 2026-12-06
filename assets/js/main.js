@@ -67,7 +67,7 @@
         article.innerHTML = `
           <div>
             <h2>Standardlizenz</h2>
-            <p>Fiktives Projektmanagement-Produkt · Digitaler Artikel</p>
+            <p>Fiktives Projektmanagement-Produkt - Digitaler Artikel</p>
             <button type="button" class="cart-remove" id="cart-remove">
               Artikel entfernen
             </button>
